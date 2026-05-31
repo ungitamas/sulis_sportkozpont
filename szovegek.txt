@@ -1,0 +1,33 @@
+---------------------------------------------------
+A főoldal jobb oldali oszlopának szövege:
+---------------------------------------------------
+Sulis Sportközpont
+Intézményünk 2015-ben nyitotta meg kapuit. Uszodánk mellett vendégeinknek úszásoktatást és csoportos edzésprogramokat kínálunk. Az alábbi ikonokra kattintva bővebb információt kaphat szolgáltatásainkról.
+
+--------------------------------------------------
+A beillesztendő HTML-kód:
+--------------------------------------------------
+<img src="uszas.png" class="icon mt-5" id="narancs_ragyogas">
+<p class="kozepre">Úszásoktatás</p>
+<img src="edzes.png" class="icon mt-5">
+<p class="kozepre">Csoportos edzés</p>
+
+--------------------------------------------------
+Az uszas.html szövege:
+--------------------------------------------------
+Úszásoktatás
+Úszásoktatásunk során a kezdő és haladó tanulók biztonságos környezetben sajátíthatják el az alapvető úszásnemeket. Oktatóink játékos, fokozatos feladatokkal segítik a vízbiztonság kialakítását, valamint az állóképesség és a helyes technika fejlesztését.
+
+--------------------------------------------------
+Az edzes.html szövege:
+--------------------------------------------------
+Csoportos edzés
+A sportközpont tornatermében változatos, kis létszámú csoportos edzéseket tartunk. A foglalkozásokon nagy hangsúlyt kap a bemelegítés, az erősítés, a nyújtás és az állóképesség fejlesztése.
+Edzéseink kezdőknek és haladóknak is ajánlottak.
+További szolgáltatásaink:
+bemelegítés
+saját testsúlyos erősítés
+nyújtás
+állóképesség-fejlesztés
+kezdő csoport
+haladó csoport
